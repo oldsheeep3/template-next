@@ -8,3 +8,7 @@ init:
 
 clean:
 	rm -rf node_modules
+
+start: clean init
+	pnpm run build
+	pnpm run start
